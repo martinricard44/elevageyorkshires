@@ -1,0 +1,322 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Poppins", Arial, sans-serif;
+  color: #333;
+  background-color: #fff;
+  line-height: 1.6;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+header {
+  background-color: #4b2d63;
+  color: #fff;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 3rem;
+}
+
+header .logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-weight: bold;
+  font-size: 1.2rem;
+}
+
+header .logo img {
+  height: 40px;
+  width: auto;
+}
+
+nav a {
+  color: #fff;
+  margin-left: 1.5rem;
+  font-weight: 500;
+}
+
+.hero {
+  position: relative;
+  height: 400px;
+  background: url("chien-yorkshire-course-herbe.jpg") center/cover no-repeat;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  color: #fff;
+  text-align: left;
+  padding-left: 10%;
+}
+
+.hero h1 {
+  font-size: 2.2rem;
+  background: rgba(0, 0, 0, 0.3);
+  padding: 1rem 2rem;
+  border-radius: 10px;
+  max-width: 500px;
+  line-height: 1.3;
+}
+
+.intro {
+  text-align: center;
+  padding: 3rem 2rem;
+}
+
+.intro h2 {
+  font-family: "Dancing Script", cursive;
+  color: #4b2d63;
+  margin-bottom: 1rem;
+  font-size: 1.8rem;
+}
+
+.intro p {
+  max-width: 700px;
+  margin: 0 auto 1rem;
+  font-size: 1.1rem;
+}
+
+.intro strong {
+  color: #4b2d63;
+}
+
+.about {
+  background-color: transparent;
+  display: flex;
+  justify-content: center;
+  padding: 4rem 2rem;
+}
+
+.about-card {
+  background-color: #f8dce9;
+  border-radius: 30px;
+  padding: 2rem;
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+  max-width: 900px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.about-card img {
+  width: 250px;
+  border-radius: 20px;
+  object-fit: cover;
+}
+
+
+
+.about-text {
+  max-width: 500px;
+}
+
+.about-text h3 {
+  font-family: "Dancing Script", cursive;
+  color: #4b2d63;
+  font-size: 2rem;
+  margin-bottom: 1rem;
+}
+
+.about-text p {
+  margin-bottom: 1rem;
+}
+
+button,
+.about-text button,
+.card button {
+  background-color: #4b2d63;
+  color: #fff;
+  border: none;
+  border-radius: 50px;
+  padding: 0.9rem 2rem;
+  cursor: pointer;
+  font-weight: 600;
+  transition: all 0.3s ease;
+  font-family: "Poppins", sans-serif;
+}
+
+button:hover {
+  background-color: #4b2d63;
+  transform: scale(1.05);
+}
+
+.banner {
+  position: relative;
+  color: #fff;
+  text-align: center;
+  font-style: italic;
+  font-size: 1.2rem;
+  padding: 4rem 2rem;
+  background: url("FOND_OS.jpg") center/cover no-repeat;
+}
+
+.banner::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(166, 116, 73, 0.7);
+  z-index: 0;
+}
+
+.banner p,
+.banner {
+  position: relative;
+  z-index: 1;
+  padding-top: 3rem;
+}
+
+.cards {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 2rem;
+  padding: 3rem 2rem;
+  text-align: center;
+}
+
+.card {
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+  width: 280px;
+  padding: 2rem 1rem;
+}
+
+.card img {
+  width: 120px;
+  height: 120px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 5px solid #4b2d63;
+  margin-bottom: 1rem;
+}
+
+.card h4 {
+  color: #4b2d63;
+  margin-bottom: 0.5rem;
+}
+
+.card p {
+  font-size: 0.95rem;
+  margin-bottom: 1rem;
+}
+
+footer
+{
+    background-color: #4b2d63;
+    color: #fff;
+    padding: 2rem 1rem;
+    font-size: 0.95rem;
+}
+
+.footer-container
+{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1200px;
+    margin: 0 auto;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+
+.footer-left
+{
+    flex: 1;
+    text-align: left;
+}
+
+.footer-left i 
+{
+    margin-right: 8px;
+}
+
+.footer-center 
+{
+    flex: 1;
+    text-align: center;
+}
+
+.footer-center img
+{
+    height: 80px;
+    width: auto;
+}
+
+.footer-right
+{
+    flex: 1;
+    text-align: center;
+}
+
+.footer-right p
+{
+    margin-bottom: 0.5rem;
+}
+
+.footer-right a 
+{
+    color: #fff;
+    margin: 0 0.5rem;
+    font-size: 1.3rem;
+    transition: color 0.3s ease;
+}
+
+.big-image img {
+  width: 100%;
+  height: 400px;
+  object-fit: cover;
+  display: block;
+}
+
+@media (max-width: 768px) {
+  .about-card {
+    flex-direction: column;
+  }
+
+  .cards {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  header {
+    flex-direction: column;
+  }
+
+  nav {
+    margin-top: 1rem;
+  }
+}
+
+html
+{
+    scroll-behavior: smooth;
+}
+
+.banner-image
+{
+    position: relative;
+    height: 220px;
+    background: url("chien-yorkshire-herbe.jpg") center/cover no-repeat;
+    margin-bottom: -50px;
+    z-index: 2;
+}
+
+.banner_1
+{
+    position: relative;
+    z-index: 1;
+}
+
+
+
